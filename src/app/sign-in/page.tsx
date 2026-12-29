@@ -72,9 +72,11 @@ export default function SignInPage() {
                 className="border-border/60 focus-visible:ring-primary"
               />
             </div>
-            <Button type="submit" className="w-full">
-              Sign in
-              <ArrowRight className="ml-2 h-4 w-4" />
+            <Button className="w-full cursor-pointer" asChild>
+              <Link href="/transactions">
+                Sign in
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
             </Button>
 
             <div className="relative my-4">

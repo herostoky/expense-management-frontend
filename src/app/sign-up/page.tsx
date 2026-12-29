@@ -120,9 +120,11 @@ export default function SignUpPage() {
               </label>
             </div>
 
-            <Button type="submit" className="w-full">
-              Create account
-              <ArrowRight className="ml-2 h-4 w-4" />
+            <Button className="w-full cursor-pointer" asChild>
+              <Link href="/transactions">
+                Create account
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
             </Button>
 
             <div className="relative my-4">

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -29,6 +30,13 @@ import {
 export default function TransactionsPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+      <Link
+        href="/dashboard"
+        className="inline-flex items-center text-sm text-muted-foreground hover:text-foreground transition-colors cursor-pointer"
+      >
+        <ArrowLeftIcon className="h-4 w-4 mr-1" />
+        Back to dashboard
+      </Link>
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6 sm:pr-14">
         <div>
           <h1 className="text-3xl font-bold tracking-tight text-foreground">
@@ -39,9 +47,14 @@ export default function TransactionsPage() {
           </p>
         </div>
         <div className="flex items-center space-x-3 self-end sm:self-auto">
-          <Button className="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">
-            <PlusIcon className="h-4 w-4 mr-2" />
-            New Transaction
+          <Button
+            className="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors cursor-pointer"
+            asChild
+          >
+            <Link href="/transactions/new">
+              <PlusIcon className="h-4 w-4 mr-2" />
+              New Transaction
+            </Link>
           </Button>
         </div>
       </div>
