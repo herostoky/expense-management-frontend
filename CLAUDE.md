@@ -1,0 +1,56 @@
+# Expense Management Frontend
+
+Next.js 15 (App Router) + React 19 + TypeScript + TailwindCSS 4 + shadcn/ui.
+
+## Workflow rules
+
+- Never commit or push. The user validates, commits, and pushes. You may suggest a commit message, nothing more.
+- No em dashes or en dashes anywhere (docs, comments, commits, changelog). Use commas, colons, parentheses, or two sentences.
+- No emojis anywhere (docs, comments, commits, changelog). Use plain text, e.g. status tags like (Done) / (Partial) / (Planned).
+- Keep the Obsidian docs in [expense-manager-ui-docs/](expense-manager-ui-docs/) up to date.
+- Keep [CHANGELOG.md](CHANGELOG.md) updated.
+- Build must stay at 0 warnings, 0 errors, tests green. Verify with `npm run build` and `npm run lint`.
+
+## Principles
+
+- Follow DRY and KISS.
+- Use loading and error boundaries for async tasks.
+- Use consistent patterns across designs.
+
+## TypeScript and naming
+
+- Strict typing, always.
+- PascalCase for components and types. kebab-case for file names. camelCase for variables and props.
+- Use the `@/` import alias for internal modules. Avoid deep relative imports like `../../../`.
+- Group imports: external, then internal, then styles.
+- Prefer destructuring over dot access.
+
+## Syntax
+
+- Always use curly braces for blocks, opening brace on the same line.
+- Use self-closing tags where appropriate.
+- Use `className` not `class`, `onClick` not `onclick`.
+
+## Styling
+
+- TailwindCSS utility-first classes. No inline styles.
+- Compose classes in order: layout, spacing, color, effects.
+- Clean, minimal, modern layout. Consistent color palette from `global.css`.
+- Responsive via Tailwind breakpoints. Use max-width containers like `max-w-4xl`.
+- Smooth transitions and animations on UI elements.
+- Use `cursor-pointer` on buttons and links.
+
+## Accessibility
+
+- Use `aria-*` attributes where relevant.
+- Use `alt` on images.
+
+## Components
+
+Always use the shadcn/ui primitives instead of raw HTML elements:
+
+- `<Button>` not `<a>` or `<div>` for buttons.
+- `<Link>` not `<a>` or `<div>` for navigation.
+- `<Image>` not `<img>`.
+- `<Input>` not `<input>`, `<Select>` not `<select>`, `<Textarea>` not `<textarea>`.
+- `<Modal>`, `<Tooltip>`, `<Popover>`, `<Dropdown>`, `<Accordion>`, `<Tabs>` not `<div>` or `<span>`.
