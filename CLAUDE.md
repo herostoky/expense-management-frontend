@@ -9,13 +9,19 @@ Next.js 15 (App Router) + React 19 + TypeScript + TailwindCSS 4 + shadcn/ui.
 - No emojis anywhere (docs, comments, commits, changelog). Use plain text, e.g. status tags like (Done) / (Partial) / (Planned).
 - Keep the Obsidian docs in [expense-manager-ui-docs/](expense-manager-ui-docs/) up to date.
 - Keep [CHANGELOG.md](CHANGELOG.md) updated.
-- Build must stay at 0 warnings, 0 errors, tests green. Verify with `npm run build` and `npm run lint`.
+- Build must stay at 0 warnings, 0 errors, tests green. Verify with `pnpm build`, `pnpm lint`, and `pnpm test`.
 
 ## Principles
 
 - Follow DRY and KISS.
 - Use loading and error boundaries for async tasks.
 - Use consistent patterns across designs.
+
+## Testing
+
+- Vitest + React Testing Library, jsdom environment. Config in `vitest.config.ts`, setup in `vitest.setup.ts`.
+- Co-locate tests next to the code as `*.test.ts(x)` under `src/`.
+- Run with `pnpm test`, or `pnpm test:watch` while developing.
 
 ## TypeScript and naming
 
