@@ -17,7 +17,6 @@ import {
   MinusIcon,
   ArrowRightIcon,
   WalletIcon,
-  FilterIcon,
   CalendarIcon,
   ArrowUpCircleIcon,
   ArrowDownCircleIcon,
@@ -357,7 +356,7 @@ export default function TransactionsPage() {
                       <span>Cash</span>
                       <span className="text-muted-foreground/50">•</span>
                       <span className="text-xs">
-                        John's car repair emergency
+                        John&apos;s car repair emergency
                       </span>
                     </div>
                   </div>

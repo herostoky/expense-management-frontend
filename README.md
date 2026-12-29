@@ -1,6 +1,7 @@
 # Expense Management
 
-Expense Management is a modern, responsive web application designed to help users manage their expenses and incomes efficiently. The app provides features for tracking financial transactions, categorizing them, and gaining insights into spending and earning patterns.
+Expense Management is a modern, responsive web application designed to help users manage their expenses and incomes efficiently. The app provides features for tracking financial transactions,
+categorizing them, and gaining insights into spending and earning patterns.
 
 ## Features
 

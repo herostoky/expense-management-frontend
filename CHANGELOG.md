@@ -14,9 +14,13 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 - Project CLAUDE.md consolidating coding conventions, principles, UI design, and workflow rules.
 - Transactions list page (Partial, in progress on features/transaction-list).
 
-### Notes
+### Changed
 
-- Build and lint currently fail on pre-existing issues in `src/app/transactions/page.tsx` (unused `FilterIcon` import, unescaped apostrophe). Not yet resolved.
+- Standardized on pnpm as the package manager, removed `package-lock.json`.
+
+### Fixed
+
+- Lint and build errors in `src/app/transactions/page.tsx` (unused `FilterIcon` import, unescaped apostrophe). Build, lint, and tests are now green.
 
 ## [0.1.0] - 2025-05-01
 
