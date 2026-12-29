@@ -15,6 +15,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Separator } from "@/components/ui/separator";
+import { uiComponents } from "../_components/component-registry";
 
 function Section({
   title,
@@ -47,6 +48,14 @@ export default function UiComponentsPage() {
         Every shadcn primitive, rendered live. The buttons, checkbox, and input
         below are interactive.
       </p>
+
+      <div className="flex flex-wrap gap-1.5">
+        {uiComponents.map((component) => (
+          <Badge key={component.name} variant="secondary">
+            {component.name}
+          </Badge>
+        ))}
+      </div>
 
       <Section
         title="Button"

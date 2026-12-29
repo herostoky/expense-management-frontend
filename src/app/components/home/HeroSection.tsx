@@ -34,7 +34,9 @@ export default function HeroSection() {
         <Card className="aspect-square max-w-md mx-auto rounded-2xl shadow-xl border-border/40">
           <CardHeader>
             <div className="flex justify-between items-center">
-              <CardTitle className="text-black">Expense Overview</CardTitle>
+              <CardTitle className="text-foreground">
+                Expense Overview
+              </CardTitle>
               <span className="text-sm text-muted-foreground">August 2023</span>
             </div>
           </CardHeader>

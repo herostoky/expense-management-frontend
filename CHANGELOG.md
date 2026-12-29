@@ -12,16 +12,23 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 - Test scripts: `pnpm test` (single run) and `pnpm test:watch`.
 - Initial tests: `cn` class-name utility and the `Button` component.
 - Project CLAUDE.md consolidating coding conventions, principles, UI design, and workflow rules.
-- In-app UI book at `/ui` (Overview, Pages, Components, Colors) as the living, interactive UI inventory.
+- In-app UI book at `/ui` (Overview, Pages, Components, Colors) as the living, interactive UI inventory. Guarded out of production (returns 404), with a theme toggle in its header.
 - Pages and features map in the Obsidian vault at `expense-manager-ui-docs/UI/Pages and Features.md`.
+- Dark and light mode via next-themes, defaulting to the system preference.
+- Component registry with a test that fails if a primitive is added or removed without being listed in the UI book.
 - Transactions list page (Partial, in progress on features/transaction-list).
 
 ### Changed
 
 - Standardized on pnpm as the package manager, removed `package-lock.json`.
+- Redesigned the color theme: neutral gray base, a single near-black primary, and one cohesive blue family for charts. Removed the unused sidebar token set.
+- Set real app metadata in the root layout (was the default create-next-app title and description).
 
 ### Fixed
 
+- Dark mode did not work: `@theme inline` hardcoded the token values, so Tailwind utilities never followed the `.dark` palette. Tokens now reference CSS variables.
+- Dark mode was also never activated (no dark class on the document). next-themes now handles activation, defaulting to the system preference.
+- Hero card title used a hardcoded `text-black` that was invisible in dark mode.
 - Lint and build errors in `src/app/transactions/page.tsx` (unused `FilterIcon` import, unescaped apostrophe). Build, lint, and tests are now green.
 
 ## [0.1.0] - 2025-05-01
