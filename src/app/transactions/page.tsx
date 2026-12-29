@@ -28,8 +28,8 @@ import {
 
 export default function TransactionsPage() {
   return (
-    <div className="container mx-auto py-8 space-y-8 max-w-6xl">
-      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+    <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6 sm:pr-14">
         <div>
           <h1 className="text-3xl font-bold tracking-tight text-foreground">
             Transactions
@@ -233,7 +233,7 @@ export default function TransactionsPage() {
                       <ArrowUpCircleIcon className="h-5 w-5" />
                     </div>
                   </div>
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <div className="font-medium flex items-center">
                       <span>Salary</span>
                       <Badge
@@ -265,7 +265,7 @@ export default function TransactionsPage() {
                       <ArrowDownCircleIcon className="h-5 w-5" />
                     </div>
                   </div>
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <div className="font-medium flex items-center">
                       <span>Rent</span>
                       <Badge
@@ -295,7 +295,7 @@ export default function TransactionsPage() {
                       <ShoppingCartIcon className="h-5 w-5" />
                     </div>
                   </div>
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <div className="font-medium flex items-center">
                       <span>Supermarket</span>
                       <Badge
@@ -342,7 +342,7 @@ export default function TransactionsPage() {
                       <HandshakeIcon className="h-5 w-5" />
                     </div>
                   </div>
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <div className="font-medium flex items-center">
                       <span>Loan to Friend</span>
                       <Badge
@@ -374,7 +374,7 @@ export default function TransactionsPage() {
                       <ShoppingCartIcon className="h-5 w-5" />
                     </div>
                   </div>
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <div className="font-medium flex items-center">
                       <span>Restaurant</span>
                       <Badge
@@ -423,7 +423,7 @@ export default function TransactionsPage() {
                       <WifiIcon className="h-5 w-5" />
                     </div>
                   </div>
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <div className="font-medium flex items-center">
                       <span>Internet Bill</span>
                       <Badge

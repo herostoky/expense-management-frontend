@@ -15,6 +15,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 - In-app UI book at `/ui` (Overview, Pages, Components, Colors) as the living, interactive UI inventory. Guarded out of production (returns 404), with a theme toggle in its header.
 - Pages and features map in the Obsidian vault at `expense-manager-ui-docs/UI/Pages and Features.md`.
 - Dark and light mode via next-themes, defaulting to the system preference.
+- Global theme toggle on every page, fixed at the top right (previously only on the UI book).
 - Component registry with a test that fails if a primitive is added or removed without being listed in the UI book.
 - Transactions list page (Partial, in progress on features/transaction-list).
 
@@ -29,6 +30,8 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 - Dark mode did not work: `@theme inline` hardcoded the token values, so Tailwind utilities never followed the `.dark` palette. Tokens now reference CSS variables.
 - Dark mode was also never activated (no dark class on the document). next-themes now handles activation, defaulting to the system preference.
 - Hero card title used a hardcoded `text-black` that was invisible in dark mode.
+- Transactions page content touched the screen edges on mobile (no horizontal padding); added responsive page padding.
+- Sign-up first and last name fields were cramped on narrow screens; they now stack below the `sm` breakpoint.
 - Lint and build errors in `src/app/transactions/page.tsx` (unused `FilterIcon` import, unescaped apostrophe). Build, lint, and tests are now green.
 
 ## [0.1.0] - 2025-05-01

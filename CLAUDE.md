@@ -43,10 +43,17 @@ Next.js 15 (App Router) + React 19 + TypeScript + TailwindCSS 4 + shadcn/ui.
 
 - TailwindCSS utility-first classes. No inline styles.
 - Compose classes in order: layout, spacing, color, effects.
-- Clean, minimal, modern layout. Consistent color palette from `global.css`.
-- Responsive via Tailwind breakpoints. Use max-width containers like `max-w-4xl`.
+- Clean, minimal, modern layout. Consistent color palette from `globals.css`.
+- Mobile first and responsive: style for small screens first, then layer on `sm:` `md:` `lg:` breakpoints. Every page must work on mobile.
+- Use max-width containers like `max-w-4xl` and pad page edges (`px-4 sm:px-6 lg:px-8`).
 - Smooth transitions and animations on UI elements.
 - Use `cursor-pointer` on buttons and links.
+
+## Theming
+
+- Dark and light mode via next-themes, defaulting to the system preference.
+- Color tokens live in `src/app/globals.css` (`:root` and `.dark`), read through `@theme inline` var() mappings. Never hardcode colors (no `text-black`, `bg-white`); use tokens so both themes work.
+- A global theme toggle lives in the root layout and appears on every page, fixed at the top right. Keep that corner clear of other controls. When an app shell or nav exists, move the toggle into it.
 
 ## Accessibility
 
