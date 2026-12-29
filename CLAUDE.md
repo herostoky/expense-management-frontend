@@ -8,6 +8,8 @@ Next.js 15 (App Router) + React 19 + TypeScript + TailwindCSS 4 + shadcn/ui.
 - No em dashes or en dashes anywhere (docs, comments, commits, changelog). Use commas, colons, parentheses, or two sentences.
 - No emojis anywhere (docs, comments, commits, changelog). Use plain text, e.g. status tags like (Done) / (Partial) / (Planned).
 - Keep the Obsidian docs in [expense-manager-ui-docs/](expense-manager-ui-docs/) up to date.
+- UI book: the live UI inventory is the in-app `/ui` route ([src/app/ui/](src/app/ui/)), covering pages, components, and colors.
+- Before building a feature, check `/ui` and reuse what exists. After adding or changing any UI, update the matching `/ui` section in the same change.
 - Keep [CHANGELOG.md](CHANGELOG.md) updated.
 - Build must stay at 0 warnings, 0 errors, tests green. Verify with `pnpm build`, `pnpm lint`, and `pnpm test`.
 

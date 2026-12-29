@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Domain/Core Functionalities.md",
+                "file": "UI/Pages and Features.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Core Functionalities"
+              "title": "Pages and Features"
             }
           }
         ]
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Domain/Core Functionalities.md",
+                "file": "UI/Pages and Features.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Domain/Core Functionalities.md",
+                "file": "UI/Pages and Features.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Domain/Core Functionalities.md",
+                "file": "UI/Pages and Features.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,5 +192,9 @@
     }
   },
   "active": "0d2191712c4a8c0d",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "Domain/Core Functionalities.md",
+    "UI/Pages and Features.md",
+    "UI"
+  ]
 }

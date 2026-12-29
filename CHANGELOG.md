@@ -12,6 +12,8 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 - Test scripts: `pnpm test` (single run) and `pnpm test:watch`.
 - Initial tests: `cn` class-name utility and the `Button` component.
 - Project CLAUDE.md consolidating coding conventions, principles, UI design, and workflow rules.
+- In-app UI book at `/ui` (Overview, Pages, Components, Colors) as the living, interactive UI inventory.
+- Pages and features map in the Obsidian vault at `expense-manager-ui-docs/UI/Pages and Features.md`.
 - Transactions list page (Partial, in progress on features/transaction-list).
 
 ### Changed
